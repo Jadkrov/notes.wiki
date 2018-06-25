@@ -1,4 +1,4 @@
 
 ### Errors:
-[Link](https://github.com/Jadkrov/notes/wiki/MySqlErrors)
+[Link](https://github.com/Jadkrov/notes/wiki/MySql-errors)
 1. DISTINCT
